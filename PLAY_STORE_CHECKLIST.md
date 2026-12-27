@@ -30,7 +30,7 @@
 - Short description (max 80): PLI, RPLI & Post Office scheme calculators, customers and reminders.
 - Full description: neeche
 - Icon 512x512, Feature graphic 1024x500, phone screenshots (min 2) - India Post logo/emblem NA lagana
-- Category: Finance (ya Tools); Contact email: mithun.kumar91729@gmail.com
+- Category: Finance (ya Tools); Contact email: mithundigitalworks@gmail.com
 
 ### Full description (draft)
 Dakfolio helps you calculate, compare and manage PLI / RPLI premiums and Post Office savings schemes - offline, on your phone.
